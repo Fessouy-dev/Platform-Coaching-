@@ -1,0 +1,24 @@
+﻿<link rel="stylesheet" href="~/CSS/Inscription.css" />
+<div class="inscription-form-container">
+    <form asp-action="Inscription" asp-controller="Coach" method="post" class="inscription-form">
+        <h2>Formulaire d'inscription</h2>
+
+
+        <label for="Nom">Nom</label>
+        <input type="text" id="Nom" name="Nom" required>
+
+        <label for="Prenom">Prénom</label>
+        <input type="text" id="Prenom" name="Prenom" required>
+
+        <label for="Email">Email</label>
+        <input type="email" id="Email" name="Email" required>
+
+        <label for="MotDePasse">Mot de Passe</label>
+        <input type="password" id="MotDePasse" name="MotDePasse" required>
+
+        <label for="Specialites">Spécialités</label>
+        <input type="text" id="Specialites" name="Specialites" required>
+
+        <button type="submit">S'inscrire</button>
+    </form>
+</div>  

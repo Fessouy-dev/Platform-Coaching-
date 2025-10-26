@@ -1,0 +1,188 @@
+﻿@* @model Paiement
+@Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+<form asp-action="ConfirmerPaiement" method="post" onsubmit="return validerPaiement()">
+    <input type="hidden" asp-for="Montant" />
+    <input type="hidden" asp-for="PackId" />
+
+    <h2>Paiement</h2>
+    <p>Montant : @Model.Montant €</p>
+
+    <!-- Choix de la méthode de paiement -->
+    <div>
+        <label for="paypal">PayPal</label>
+        <input type="radio" id="paypal" name="MethodePaiement" value="PayPal" onclick="afficherDetailsPaiement('paypal')">
+
+        <label for="carte">Carte Bancaire</label>
+        <input type="radio" id="carte" name="MethodePaiement" value="Carte de crédit" onclick="afficherDetailsPaiement('carte')">
+    </div>
+
+    <!-- Détails pour PayPal -->
+    <div id="details-paypal" style="display: none;">
+        <h3>Informations PayPal</h3>
+        <label for="paypal-email">Adresse e-mail PayPal :</label>
+        <input type="email" id="paypal-email" name="PayPalEmail" placeholder="exemple@email.com">
+    </div>
+
+    <!-- Détails pour Carte Bancaire -->
+    <div id="details-carte" style="display: none;">
+        <h3>Informations de la Carte Bancaire</h3>
+        <label for="carte-numero">Numéro de carte :</label>
+        <input type="text" id="carte-numero" name="NumeroCarte" placeholder="1234 5678 9012 3456" maxlength="16">
+
+        <label for="carte-expiration">Date d'expiration :</label>
+        <input type="month" id="carte-expiration" name="ExpirationCarte">
+
+        <label for="carte-cvc">CVC :</label>
+        <input type="text" id="carte-cvc" name="CvcCarte" placeholder="123" maxlength="3">
+    </div>
+
+    <button type="submit">Payer</button>
+</form>
+
+<script>
+    function afficherDetailsPaiement(methode) {
+        // Masquer tous les détails de paiement
+        document.getElementById('details-paypal').style.display = 'none';
+        document.getElementById('details-carte').style.display = 'none';
+
+        // Afficher les détails correspondants
+        if (methode === 'paypal') {
+            document.getElementById('details-paypal').style.display = 'block';
+        } else if (methode === 'carte') {
+            document.getElementById('details-carte').style.display = 'block';
+        }
+    }
+
+    // Validation pour vérifier si une méthode de paiement est sélectionnée
+    function validerPaiement() {
+        var methodSelected = document.querySelector('input[name="MethodePaiement"]:checked');
+        if (!methodSelected) {
+            alert('Veuillez sélectionner une méthode de paiement.');
+            return false;  // Empêche la soumission du formulaire
+        }
+        return true;  // Permet la soumission du formulaire si une méthode est sélectionnée
+    }
+</script>
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-danger">
+        <ul>
+            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+            {
+                <li>@error.ErrorMessage</li>
+            }
+        </ul>
+    </div>
+}
+ *@
+ @model Paiement 
+ 
+ <head>
+<link rel="stylesheet" href="~/css/Paiment.css?v=1.0"/>
+</head>
+<header class="header" style="@(ViewData["HideHeader"]?.ToString() == "true" ? "display:none;" : "display:block;")">
+    </header>
+<div class="payment-container">
+    
+    <div class="payment-methods">
+        <h2>Payment Methods</h2>
+        <div class="methods">
+            <img src="~/img/mastercard.png" alt="MasterCard" />
+            <img src="~/img/Paypall.png" alt="PayPal" />
+            <img src="~/img/visa.png" alt="Visa" />
+        </div>
+        <div class="pricing">
+            <h3>@Model.Pack?.Nom</h3>
+            <p class="price">@Model.Pack?.Nom</p>
+            <ul>
+                
+                <li>Acces au different Exercice</li>
+                <li>Programme Nutrition Adaptables </li>
+            </ul>
+            <p class="total">Total Amount: @Model.Montant €/Mois</p>
+            <p class="note">Fund will be not refundable.</p>
+        </div>
+    </div>
+
+    <div class="payment-form">
+        <form asp-action="ConfirmerPaiement" method="post" onsubmit="return validerPaiement()">
+            <input type="hidden" asp-for="Montant" />
+            <input type="hidden" asp-for="PackId" />
+
+            <h2>Payment Form</h2>
+
+            <!-- Payment Information -->
+            <fieldset>
+                <legend>Payment Information</legend>
+                <label for="MethodePaiement">Select a payment method</label>
+                <select id="MethodePaiement" name="MethodePaiement" onchange="afficherDetailsPaiement(this.value)">
+                    <option value="">-- Select --</option>
+                    <option value="PayPal">PayPal</option>
+                    <option value="Carte de crédit">Credit Card</option>
+                </select>
+
+                <div id="details-paypal" class="details hidden">
+                    <label for="paypal-email">PayPal Email</label>
+                    <input type="email" id="paypal-email" name="PayPalEmail" placeholder="example@email.com" />
+                </div>
+
+                <div id="details-carte" class="details hidden">
+                    <label for="carte-numero">Card Number</label>
+                    <input type="text" id="carte-numero" name="NumeroCarte" maxlength="16" placeholder="1234 5678 9012 3456" />
+
+                    <label for="carte-expiration">Expiration Date</label>
+                    <input type="month" id="carte-expiration" name="ExpirationCarte" />
+
+                    <label for="carte-cvc">CVC</label>
+                    <input type="text" id="carte-cvc" name="CvcCarte" maxlength="3" placeholder="123" />
+                </div>
+            </fieldset>
+
+            <!-- Billing Information -->
+            <fieldset>
+                <legend>Billing Information</legend>
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="FullName" required />
+
+                <label for="phone">Email</label>
+                <input type="text" id="Email" name="Email" />
+
+                <label for="country">Country</label>
+                <select id="country" name="Country">
+                    <option value="">-- Select --</option>
+                    <option value="FR">France</option>
+                    <option value="US">United States</option>
+                </select>
+
+                <label for="postal-code">Zip/Postal Code</label>
+                <input type="text" id="postal-code" name="PostalCode" />
+            </fieldset>
+
+            <div class="remember-me">
+                <input type="checkbox" id="remember" name="RememberMe" />
+                <label for="remember">Remember Me</label>
+            </div>
+
+            <button type="submit" class="btn-primary">Continue</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    function afficherDetailsPaiement(methode) {
+        document.querySelectorAll('.details').forEach(e => e.classList.add('hidden'));
+        if (methode === 'PayPal') document.getElementById('details-paypal').classList.remove('hidden');
+        if (methode === 'Carte de crédit') document.getElementById('details-carte').classList.remove('hidden');
+    }
+
+    function validerPaiement() {
+        var methodSelected = document.getElementById('MethodePaiement').value;
+        if (!methodSelected) {
+            alert('Veuillez sélectionner une méthode de paiement.');
+            return false;
+        }
+        return true;
+    }
+</script>

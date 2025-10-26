@@ -1,0 +1,67 @@
+﻿@model IEnumerable<Pack>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Cartes</title>
+    <link rel="stylesheet" href="~/css/Forfait.css">
+</head>
+<body>
+    <div class="card-container">
+        @foreach (var pack in Model)
+        {
+            <div class="card-box-wrapper">
+                <div class="card_box">
+                    <h2>@pack.Nom</h2>
+                    <p>
+                        @if (pack.Type == TypeDePack.Standard)
+                        {
+                            <text>Idéal pour ceux qui souhaitent un suivi équilibré en coaching et nutrition.</text>
+                        }
+                        else if (pack.Type == TypeDePack.Premium)
+                        {
+                            <text>Pour un suivi intensif avec un plan nutritionnel avancé et du coaching intensif.</text>
+                        }
+                        else if (pack.Type == TypeDePack.VIP)
+                        {
+                            <text>Pour une transformation complète en coaching, nutrition et bien-être.</text>
+                        }
+                    </p>
+                    <ul>
+                        @if (pack.Type == TypeDePack.Standard)
+                        {
+                            <li>Plan d'action personnalisé.</li>
+                            <li>Programme nutritionnel de base.</li>
+                            <li>Suivi hebdomadaire des objectifs.</li>
+                            <li>Bonus : Recettes simples et équilibrées.</li>
+                            <li> Prix : @pack.Prix</li>
+                        }
+                        else if (pack.Type == TypeDePack.Premium)
+                        {
+                            <li>Accès direct au coach par e-mail.</li>
+                            <li>Plan détaillé de développement personnel.</li>
+                            <li>Plan nutritionnel avancé.</li>
+                            <li>Bonus : Séance de groupe en ligne.</li>
+                            <li> Prix : @pack.Prix</li>
+                        }
+                        else if (pack.Type == TypeDePack.VIP)
+                        {
+                            <li>Séances illimitées de coaching.</li>
+                            <li>Coaching holistique : santé, carrière, relations.</li>
+                            <li>Plan nutritionnel ultra-personnalisé.</li>
+                            <li>Accès exclusif à un portail VIP.</li>
+                            <li>Bonus : Retraite ou atelier en présentiel.</li>
+                            <li> Prix : @pack.Prix</li>
+                        }
+                    </ul>
+                    <form asp-action="Paiement" method="get">
+                        <input type="hidden" name="packId" value="@pack.Id" />
+                        <button type="submit">Choisir ce pack</button>
+                    </form>
+                </div>
+            </div>
+        }
+    </div>
+</body>
+</html>

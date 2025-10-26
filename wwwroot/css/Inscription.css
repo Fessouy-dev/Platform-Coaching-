@@ -1,0 +1,124 @@
+﻿/* Conteneur principal */
+.inscription-form-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 80vh; /* Assure une hauteur de 80% de l'écran */
+	padding: 20px;
+	background-color: #333;
+	border-radius: 10px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	font-family: Arial, sans-serif;
+}
+
+/* Formulaire */
+.inscription-form {
+	background-color: #222;
+	color: white;
+	padding: 20px;
+	border-radius: 10px;
+	width: 100%;
+	max-width: 500px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+	/* Titre du formulaire */
+	.inscription-form h2 {
+		text-align: center;
+		font-size: 24px;
+		margin-bottom: 20px;
+		color: white;
+	}
+
+	/* Champs de saisie */
+	.inscription-form div {
+		margin-bottom: 15px;
+	}
+
+	.inscription-form label {
+		display: block;
+		margin-bottom: 5px;
+		font-weight: bold;
+		color: white;
+	}
+
+	.inscription-form input[type="text"],
+	.inscription-form input[type="number"],
+	.inscription-form input[type="radio"] {
+		width: 100%;
+		padding: 10px;
+		border: 1px solid #ccc;
+		border-radius: 5px;
+		font-size: 14px;
+		color: white;
+		background-color: #222;
+	}
+
+	.inscription-form input[type="radio"] {
+		width: auto;
+		margin-right: 10px;
+	}
+
+	.inscription-form input:focus {
+		border-color: #007bff;
+		outline: none;
+	}
+
+/* Options de genre */
+.gender-box {
+	margin-bottom: 20px;
+}
+
+.gender-option {
+	display: flex;
+	gap: 20px;
+}
+
+.gender {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+}
+
+	.gender label {
+		font-weight: normal;
+		color: white;
+	}
+
+/* Bouton de soumission */
+.inscription-form button {
+	width: 100%;
+	padding: 10px;
+	background-color: #007bff;
+	border: none;
+	border-radius: 5px;
+	color: white;
+	font-size: 16px;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+	.inscription-form button:hover {
+		background-color: #0056b3;
+	}
+
+/* Messages d'erreur */
+.text-danger {
+	font-size: 12px;
+	color: red;
+}
+
+/* Adaptation pour les petits écrans */
+@media (max-width: 768px) {
+	.inscription-form-container {
+		padding: 15px;
+	}
+
+	.gender-option {
+		flex-direction: column;
+	}
+
+	.gender {
+		margin-bottom: 10px;
+	}
+}

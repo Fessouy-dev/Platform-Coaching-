@@ -1,0 +1,96 @@
+﻿@model Plateform_Coaching.Models.QuestionnaireViewModel
+<head>
+    <link rel="stylesheet" href="~/css/QuestionnaireDesigne.css" />
+</head>
+<header class="header" style="@(ViewData["HideHeader"]?.ToString() == "true" ? "display:none;" : "display:block;")">
+</header>
+<section class="inscription-form-container">
+    <form method="post" class="inscription-form">
+        <!-- Titre du formulaire -->
+        <h2>Complétez ou modifiez votre questionnaire</h2>
+
+        <!-- Champs généraux -->
+        <div>
+            <label for="Age">Âge</label>
+            <input type="number" id="Age" asp-for="Age" required placeholder="Entrez votre âge" />
+        </div>
+
+        <div>
+            <label for="Taille">Taille (en cm)</label>
+            <input type="number" id="Taille" asp-for="Taille" required placeholder="Entrez votre taille" />
+        </div>
+
+        <!-- Sexe -->
+        <div class="gender-box">
+            <label>Sexe</label>
+            <div class="gender-option">
+                <div class="gender">
+                    <input type="radio" asp-for="Sexe" value="Homme" id="check-male" />
+                    <label for="check-male">Homme</label>
+                </div>
+                <div class="gender">
+                    <input type="radio" asp-for="Sexe" value="Femme" id="check-female" />
+                    <label for="check-female">Femme</label>
+                </div>
+            </div>
+            <span asp-validation-for="Sexe" class="text-danger"></span>
+        </div>
+
+        <!-- Activité sportive -->
+        <div class="gender-box">
+            <label>Exercez-vous une activité sportive régulière (minimum 2 fois par semaine) ?</label>
+            <div class="gender-option">
+                <div class="gender">
+                    <input type="radio" asp-for="ExerciceRegulier" value="true" id="check-sport-oui" />
+                    <label for="check-sport-oui">Oui</label>
+                </div>
+                <div class="gender">
+                    <input type="radio" asp-for="ExerciceRegulier" value="false" id="check-sport-non" />
+                    <label for="check-sport-non">Non</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fitness -->
+        <div class="gender-box">
+            <label>Faites-vous plus particulièrement du Fitness ?</label>
+            <div class="gender-option">
+                <div class="gender">
+                    <input type="radio" asp-for="Fitness" value="true" id="check-fitness-oui" />
+                    <label for="check-fitness-oui">Oui</label>
+                </div>
+                <div class="gender">
+                    <input type="radio" asp-for="Fitness" value="false" id="check-fitness-non" />
+                    <label for="check-fitness-non">Non</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pratique fitness à domicile -->
+        <div class="gender-box">
+            <label>Seriez-vous prêt à pratiquer, ou pratiquez-vous déjà, le fitness chez vous ?</label>
+            <div class="gender-option">
+                <div class="gender">
+                    <input type="radio" asp-for="PratiqueChezSoi" value="true" id="check-chezsoi-oui" />
+                    <label for="check-chezsoi-oui">Oui</label>
+                </div>
+                <div class="gender">
+                    <input type="radio" asp-for="PratiqueChezSoi" value="false" id="check-chezsoi-non" />
+                    <label for="check-chezsoi-non">Non</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Questions dynamiques -->
+        @foreach (var question in Model.Questions)
+        {
+            <div>
+                <label>@question.Text</label>
+                <input type="text" name="Questions[@question.Id].UserAnswer" value="@question.UserAnswer" placeholder="Entrez votre réponse" />
+            </div>
+        }
+
+        <!-- Bouton de soumission -->
+        <button type="submit">Soumettre</button>
+    </form>
+</section>

@@ -1,0 +1,385 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\views\\client\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:views\\client\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\views\\client\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:views\\client\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\views\\client\\questionnaire.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:views\\client\\questionnaire.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\views\\client\\sinscrire.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:views\\client\\sinscrire.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\views\\client\\afficherquestionnaire.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:views\\client\\afficherquestionnaire.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\controllers\\coachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:controllers\\coachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\wwwroot\\css\\dashobord.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:wwwroot\\css\\dashobord.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\wwwroot\\css\\inscription.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:wwwroot\\css\\inscription.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\wwwroot\\css\\questionnairedesigne.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:wwwroot\\css\\questionnairedesigne.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\views\\coach\\forfait.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:views\\coach\\forfait.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|c:\\users\\pc\\source\\repos\\plateform-coaching\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{686FEEA5-9037-40E7-946E-AA8BA0271186}|Plateform Coaching.csproj|solutionrelative:wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 38,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d4078d1-5951-4ed1-ac0e-0a8099c1cce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-25T10:06:49.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Client\\Login.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\Login.cshtml",
+              "RelativeToolTip": "Views\\Client\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-25T07:50:09.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Client\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\Index.cshtml",
+              "RelativeToolTip": "Views\\Client\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-25T07:45:21.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "Controllers\\ClientController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAmwE4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T08:32:39.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-25T10:06:54.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AfficherQuestionnaire.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\AfficherQuestionnaire.cshtml",
+              "RelativeDocumentMoniker": "Views\\Client\\AfficherQuestionnaire.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\AfficherQuestionnaire.cshtml",
+              "RelativeToolTip": "Views\\Client\\AfficherQuestionnaire.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T09:28:20.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CoachController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Controllers\\CoachController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CoachController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Controllers\\CoachController.cs",
+              "RelativeToolTip": "Controllers\\CoachController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwH8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T09:06:38.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DaShobord.css",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\wwwroot\\css\\DaShobord.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\DaShobord.css",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\wwwroot\\css\\DaShobord.css",
+              "RelativeToolTip": "wwwroot\\css\\DaShobord.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-24T18:39:48.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Sinscrire.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\Sinscrire.cshtml",
+              "RelativeDocumentMoniker": "Views\\Client\\Sinscrire.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\Sinscrire.cshtml",
+              "RelativeToolTip": "Views\\Client\\Sinscrire.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-21T17:22:53.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Questionnaire.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\Questionnaire.cshtml",
+              "RelativeDocumentMoniker": "Views\\Client\\Questionnaire.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Client\\Questionnaire.cshtml",
+              "RelativeToolTip": "Views\\Client\\Questionnaire.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T09:21:54.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QuestionnaireDesigne.css",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\wwwroot\\css\\QuestionnaireDesigne.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\QuestionnaireDesigne.css",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\wwwroot\\css\\QuestionnaireDesigne.css",
+              "RelativeToolTip": "wwwroot\\css\\QuestionnaireDesigne.css",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAYwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-24T09:22:01.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Inscription.css",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\wwwroot\\css\\Inscription.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Inscription.css",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\wwwroot\\css\\Inscription.css",
+              "RelativeToolTip": "wwwroot\\css\\Inscription.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-24T09:09:31.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Forfait.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Coach\\Forfait.cshtml",
+              "RelativeDocumentMoniker": "Views\\Coach\\Forfait.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\Views\\Coach\\Forfait.cshtml",
+              "RelativeToolTip": "Views\\Coach\\Forfait.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T08:29:46.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\style.css",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Plateform-Coaching\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "wwwroot\\css\\style.css",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-24T08:18:23.915Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

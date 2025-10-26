@@ -1,0 +1,13 @@
+﻿@model Plateform_Coaching.Models.QuestionnaireViewModel
+
+<h2>Afficher votre questionnaire</h2>
+
+<p>Âge: @Model.Age</p>
+<p>Taille: @Model.Taille</p>
+<p>Sexe : @Model.Sexe</p>
+<p>Exercice Régulier: @Model.ExerciceRegulier</p>
+<p>Fitness: @Model.Fitness</p>
+<p>Pratique chez soi: @Model.PratiqueChezSoi</p>
+
+
+<a href="@Url.Action("Questionnaire", "Client")" class="btn btn-primary">Modifier</a>

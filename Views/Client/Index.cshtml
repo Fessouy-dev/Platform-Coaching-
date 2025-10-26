@@ -1,0 +1,49 @@
+﻿<table class="table">
+    <thead>
+        <tr>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Email</th>
+            <th>Objectif</th>
+            <th>Progression</th>
+            <th>Questionnaire</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var client in Model)
+        {
+            <tr>
+                <td>@client.Nom</td>
+                <td>@client.Prenom</td>
+                <td>@client.Email</td>
+                <td>@client.Objectif</td>
+                <td>@client.Progression %</td>
+                <td>
+                    @if (client.Questionnaire != null)
+                    {
+                        <span>Âge: @client.Questionnaire.Age, Taille: @client.Questionnaire.Taille cm</span>
+
+                        <br />
+                        <span>Exercice: @(client.Questionnaire.ExerciceRegulier ? "Oui" : "Non")</span>
+
+                        <br />
+                        <span>Fitness: @(client.Questionnaire.Fitness ? "Oui" : "Non")</span>
+
+                        <br />
+                        <span>Pratique chez soi: @(client.Questionnaire.PratiqueChezSoi ? "Oui" : "Non")</span>
+                    }
+                    else
+                    {
+                        <span>Non complété</span>
+                    }
+                </td>
+                <td>
+                    <a href="@Url.Action("Details", new { id = client.Id })">Détails</a> |
+                    <a href="@Url.Action("Edit", new { id = client.Id })">Modifier</a> |
+                    <a href="@Url.Action("Delete", new { id = client.Id })">Supprimer</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

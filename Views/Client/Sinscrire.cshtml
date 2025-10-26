@@ -1,0 +1,47 @@
+﻿@model Plateform_Coaching.Models.Client
+<head>
+	<link rel="stylesheet" href="~/css/inscription.css" />
+</head>
+<body>
+    <div class="inscription-form-container">
+        <form class="inscription-form" asp-action="Sinscrire" method="post">
+            <h2>Créer un Compte</h2>
+
+            <div>
+                <label for="Nom">Nom</label>
+                <input type="text" id="Nom" asp-for="Nom" required />
+                <span asp-validation-for="Nom" class="text-danger"></span>
+            </div>
+
+            <div>
+                <label for="Prenom">Prénom</label>
+                <input type="text" id="Prenom" asp-for="Prenom" required />
+                <span asp-validation-for="Prenom" class="text-danger"></span>
+            </div>
+
+            <div>
+                <label for="Email">Email</label>
+                <input type="email" id="Email" asp-for="Email" required />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div>
+                <label for="MotDePasse">Mot de Passe</label>
+                <input type="password" id="MotDePasse" asp-for="MotDePasse" required />
+                <span asp-validation-for="MotDePasse" class="text-danger"></span>
+            </div>
+
+            <div>
+                <label for="Objectif">Objectif</label>
+                <input type="text" id="Objectif" asp-for="Objectif" />
+                <span asp-validation-for="Objectif" class="text-danger"></span>
+            </div>
+
+            <button type="submit">S'inscrire</button>
+
+            <a href="@Url.Action("Login", "Client")" style="color: #007bff; text-align: center; display: block; margin-top: 10px;">
+                Déjà un compte ? Connectez-vous
+            </a>
+        </form>
+    </div>
+</body>
