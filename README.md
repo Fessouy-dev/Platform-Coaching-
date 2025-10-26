@@ -33,9 +33,9 @@ La plateforme met également à disposition un espace coach/nutritionniste pour 
 ---
 ### 🖼️ Aperçu du projet
 
-![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/f.png),
-![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/GYM%20Forfait.png),
-![](https://github.com/MedHub-run/Plateform-Coaching/blob/ba78d48a7a7e1f6f9528677ab2e696e0d400076f/Capture%20d%E2%80%99%C3%A9cran%202025-10-24%20172029.png),
-![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/imc.png),
-![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/nut.png),
-![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/fit.png),
+![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/f.png)
+![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/GYM%20Forfait.png)
+![](https://github.com/MedHub-run/Plateform-Coaching/blob/ba78d48a7a7e1f6f9528677ab2e696e0d400076f/Capture%20d%E2%80%99%C3%A9cran%202025-10-24%20172029.png)
+![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/imc.png)
+![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/nut.png)
+![](https://github.com/MedHub-run/Plateform-Coaching/blob/3780f934198f721ce8a34be3c407a83d2c8a4c29/fit.png)
